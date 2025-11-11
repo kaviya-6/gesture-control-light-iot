@@ -1,0 +1,110 @@
+.about-bg {
+  min-height: 100vh;
+  width: 100vw;
+  background: #f8f6fb url('https://wallpapercave.com/wp/wp8002958.jpg') center center/cover no-repeat;
+  padding: 0;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.9rem 1.7rem 2.7rem 1.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-title {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 3.1rem;
+  font-weight: 500;
+  color: #28232c;
+  margin-bottom: 0.5rem;
+  margin-top: 2.2rem;
+  text-align: center;
+}
+
+.about-subtitle {
+  text-align: center;
+  font-size: 1.45rem;
+  color: #8a729d;
+  font-weight: 500;
+  margin-bottom: 2.6rem;
+}
+
+.about-bigcard {
+  width: 88%;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 1px 20px 0 #e9d8fb, 0 1.5px 11px #ece2fa;
+  padding: 2.2rem 2.1rem 1.45rem 2.1rem;
+  margin-bottom: 2.3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-bigcard h2 {
+  margin: 0 0 1.01rem 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #28232c;
+}
+.about-bigcard-desc {
+  font-size: 1.32rem;
+  color: #3f3850;
+  font-weight: 500;
+  margin: 0;
+}
+
+.about-row {
+  width: 88%;
+  display: flex;
+  gap: 1.9rem;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.about-card {
+  flex: 1 1 0;
+  min-width: 300px;
+  max-width: 490px;
+  padding: 1.75rem 1.4rem 1.3rem 1.4rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 18px 0 #e9d8fb, 0 1.5px 11px #ece2fa;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-icon {
+  margin-bottom: 0.32rem;
+}
+
+.about-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.37rem;
+  color: #23223d;
+}
+
+.about-card p {
+  font-size: 1.18rem;
+  color: #605474;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-row { flex-direction: column; gap: 1.2rem; width: 96%; }
+  .about-bigcard, .about-card { width: 100%; min-width: 0; }
+}
+
+@media (max-width: 600px) {
+  .about-title { font-size: 1.85rem; }
+  .about-container {
+    padding: 1.5rem 0.5rem 0.8rem 0.5rem;
+  }
+}

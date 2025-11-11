@@ -1,0 +1,219 @@
+.navbar {
+    background: #fff;
+    box-shadow: 0 6px 30px rgba(20, 20, 40, 0.06);
+    padding: 0.7rem 1.75rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-left,
+.nav-center,
+.nav-right {
+    display: flex;
+    align-items: center;
+}
+
+.nav-left {
+    flex: 0 0 auto;
+}
+
+/* center group will be absolutely centered on wide screens so its items remain contiguous */
+.nav-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    gap: 0.6rem;
+    display: flex;
+    align-items: center;
+}
+
+/* keep right group in normal flow; margin-left:auto will push it to the far right */
+.nav-right {
+    flex: 0 0 auto;
+    gap: 0.75rem;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #221b3a;
+    text-decoration: none;
+    letter-spacing: -0.3px;
+    margin-right: 1rem;
+}
+
+/* make brand notably bigger on desktop */
+@media (min-width: 900px) {
+    .navbar-brand {
+        font-size: 1.75rem;
+    }
+}
+
+.nav-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.45rem 0.9rem;
+    margin: 0 0.35rem;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.03rem;
+    border-radius: 8px;
+    transition: background 0.18s ease, color 0.18s ease, transform 0.12s ease, font-weight 0.12s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    background: rgba(98, 54, 255, 0.08);
+    color: #1e0fa6;
+    transform: scale(1.02);
+    font-weight: 700;
+}
+
+.nav-link.active {
+    background: rgba(98, 54, 255, 0.12);
+    color: #6236ff;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.52rem 1.1rem;
+    font-size: 1.02rem;
+    font-weight: 700;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(90deg, #6236ff, #4f2bd4);
+    color: #fff;
+    transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.cta-button:hover,
+.cta-button:focus {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 10px 30px rgba(98, 54, 255, 0.18);
+}
+
+.cta-button.ghost {
+    background: transparent;
+    color: #4a4a6a;
+    border: 1px solid rgba(74, 74, 106, 0.08);
+    font-weight: 700;
+}
+
+.cta-button.ghost:hover {
+    background: rgba(98, 54, 255, 0.06);
+    color: #2b1a9b;
+}
+
+/* Adjust main content spacing to account for navbar height */
+.page-content {
+    margin-top: 4.5rem;
+    padding: 2rem;
+}
+
+@media (max-width: 920px) {
+
+    /* undo absolute centering on medium/smaller screens so items don't overlap */
+    .nav-center {
+        position: static;
+        transform: none;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.65rem 1rem;
+    }
+
+    .nav-left {
+        justify-content: center;
+        padding-bottom: 0.35rem;
+    }
+
+    .nav-center {
+        order: 2;
+        padding: 0.5rem 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-right {
+        order: 3;
+        justify-content: center;
+        padding-top: 0.35rem;
+    }
+
+    .nav-link {
+        font-size: 0.98rem;
+        padding: 0.35rem 0.6rem;
+    }
+
+    .page-content {
+        margin-top: 6.5rem;
+    }
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-left: auto;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+.navbar {
+  background: #fff;
+  box-shadow: 0 6px 30px rgba(20, 20, 40, 0.06);
+  padding: 0.7rem 1.75rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.nav-left {
+  flex: 0 0 auto;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem; /* makes all nav items and buttons evenly spaced */
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #221b3a;
+  text-decoration: none;
+  letter-spacing: -0.3px;
+  margin-right: 1rem;
+}

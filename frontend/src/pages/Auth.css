@@ -1,0 +1,93 @@
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  background: #f7f5fa;
+}
+
+.auth-bg {
+  min-height: 100vh;
+  width: 100vw;
+  background: #f7f5fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  padding: 2.8rem 2.5rem 2.5rem 2.5rem;
+  border-radius: 18px;
+  box-shadow: 0 4px 36px rgba(124, 62, 237, 0.09), 0 1.5px 6px rgba(90,90,120,0.09);
+  min-width: 350px;
+  max-width: 370px;
+  width: 100%;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.card h3 {
+  font-size: 2rem;
+  margin: 1rem 0 0.7rem 0;
+  font-weight: 700;
+  text-align: center;
+  color: #21203a;
+}
+
+.card input {
+  font-size: 1.09rem;
+  margin: 0.65rem 0;
+  padding: 0.8rem 1em;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #f8f7fa;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.card input:focus {
+  border: 1.6px solid #a181ec;
+  background: #f6f3fb;
+}
+
+.card button[type="submit"] {
+  margin-top: 1.4rem;
+  padding: 1rem 0;
+  font-size: 1.18rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #882ffb, #6236ff 80%);
+  color: #fff;
+  border: none;
+  border-radius: 11px;
+  box-shadow: 0 2.5px 18px rgba(124,62,237,0.13);
+  cursor: pointer;
+  transition: filter 0.15s;
+}
+
+.card button[type="submit"]:hover {
+  filter: brightness(0.93);
+}
+
+.card .alt {
+  text-align: center;
+  margin-top: 1.7rem;
+  font-size: 1.01rem;
+  color: #7c3aed;
+}
+
+.card .alt span {
+  color: #232350;
+  margin-left: 0.15em;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* Optional: Responsive improvement for small devices */
+@media (max-width: 420px) {
+  .card {
+    padding: 1rem 0.4rem;
+    min-width: 90vw;
+    max-width: 96vw;
+  }
+}
